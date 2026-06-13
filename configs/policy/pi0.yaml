@@ -1,0 +1,5 @@
+# pi0 policy config: stronger flow-based VLA; Orin deployment needs quantization/RTC, see README.
+type: pi0
+pretrained_path: models/train_pi0_tableclean/checkpoints/last/pretrained_model
+task: "Clean up the table"
+device: cuda

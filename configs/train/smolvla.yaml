@@ -1,0 +1,14 @@
+# SmolVLA training config: fields map to lerobot-train arguments.
+policy_type: smolvla
+pretrained_base: lerobot/smolvla_base          # Fine-tune from the official base; use null to train from scratch.
+dataset_root: data/determ_tableclean_rgb_vla   # Self-contained remapped dataset.
+dataset_repo_id: determ_tableclean_rgb_vla
+output_dir: models/train_smolvla_tableclean
+batch_size: 64
+steps: 20000
+device: cuda
+
+# Additional arguments forwarded to lerobot-train (optional).
+extra_args:
+  save_freq: 5000
+  log_freq: 200

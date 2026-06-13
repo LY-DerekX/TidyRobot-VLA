@@ -1,0 +1,5 @@
+# SmolVLA policy config: preferred for edge deployment.
+type: smolvla
+pretrained_path: models/train_smolvla_tableclean/checkpoints/last/pretrained_model
+task: "Clean up the table"   # Must exactly match the task text in the training dataset.
+device: cuda

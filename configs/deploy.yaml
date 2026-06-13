@@ -1,0 +1,11 @@
+# Top-level deployment/evaluation config: one robot config, one policy config, and inference parameters.
+# Switch models by pointing policy to configs/policy/{act,smolvla,pi0}.yaml or by passing --policy smolvla.
+
+robot: configs/robot/so101_follower.yaml
+policy: configs/policy/smolvla.yaml
+
+fps: 30
+num_episodes: 10
+episode_time_s: 60
+reset_time_s: 30
+display_data: true

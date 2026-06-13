@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidyrobot-vla"
+version = "0.1.0"
+description = "Table cleanup VLA project with a LeRobot-based record-to-train-to-deploy workflow"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "lerobot",      # Provided by `pip install -e .` at the repository root; this project depends on it downstream.
+    "pyyaml",
+    "pandas",
+    "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+tidyrobot-record = "tidyrobot_vla.record:main"
+tidyrobot-replay = "tidyrobot_vla.replay:main"
+tidyrobot-teleop = "tidyrobot_vla.teleoperate:main"
+tidyrobot-calibrate = "tidyrobot_vla.calibrate:main"
+tidyrobot-analyze = "tidyrobot_vla.analyze:main"
+tidyrobot-train = "tidyrobot_vla.train:main"
+tidyrobot-evaluate = "tidyrobot_vla.evaluate:main"
+
+[tool.setuptools]
+packages = ["tidyrobot_vla"]
+
+[tool.ruff]
+line-length = 120

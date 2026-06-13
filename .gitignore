@@ -1,0 +1,22 @@
+# Large files: keep datasets and model weights out of git.
+data/
+models/
+outputs/
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Training and experiment artifacts.
+wandb/
+*.log
+
+# System files.
+.DS_Store

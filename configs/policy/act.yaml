@@ -1,0 +1,5 @@
+# ACT policy config: lightweight baseline without language conditioning.
+type: act
+pretrained_path: models/pretrained_model_act
+task: "Clean up the table"
+device: cuda
